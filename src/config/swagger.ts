@@ -11,7 +11,7 @@ export const setupSwagger = (app: Express) => {
         version: "1.0.0",
         description: "API documentation for ip/Geolocation api",
       },
-      servers: [{ url: "http://localhost:3000" }],
+      servers: [{ url: process.env.RENDER_EXTERNAL_URL || "http://localhost:3000" }],
     },
     apis: ["./src/routes/*.ts"],
   };
