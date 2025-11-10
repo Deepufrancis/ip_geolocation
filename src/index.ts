@@ -27,6 +27,7 @@ app.use(cookieParser());
 
 // Root 
 app.get("/", async (_req, res) => {
+   res.redirect("/api-docs");
   res.send("Hai there, API is running...");
 });
 app.use("/api", routes);
